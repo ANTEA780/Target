@@ -1,28 +1,28 @@
 {
-  "date": "2026-06-20",
+  "date": "2026-12-02",
   "completed": false,
-  "percent": 73,
+  "percent": 0,
   "exercises": [
     {
       "label": "Отжимания",
-      "cur": 75,
-      "goal": 100
+      "cur": 0,
+      "goal": 30
     },
     {
       "label": "Подтягивания",
-      "cur": 21,
-      "goal": 25
+      "cur": 0,
+      "goal": 10
     },
     {
       "label": "Приседания",
-      "cur": 100,
-      "goal": 100
+      "cur": 0,
+      "goal": 30
     },
     {
       "label": "Пресс",
-      "cur": 50,
-      "goal": 150
+      "cur": 0,
+      "goal": 30
     }
   ],
-  "updatedAt": "2026-06-20T16:59:03.743Z"
+  "updatedAt": "2026-12-02T18:23:38.939Z"
 }
