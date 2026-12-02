@@ -3,22 +3,22 @@
     {
       "id": "pushups",
       "label": "Отжимания",
-      "goal": 100
+      "goal": 30
     },
     {
       "id": "pullups",
       "label": "Подтягивания",
-      "goal": 25
+      "goal": 10
     },
     {
       "id": "squats",
       "label": "Приседания",
-      "goal": 100
+      "goal": 30
     },
     {
       "id": "abs",
       "label": "Пресс",
-      "goal": 150
+      "goal": 30
     }
   ],
   "logs": {
@@ -116,7 +116,40 @@
         ],
         "completed": false
       }
+    },
+    "2026-12": {
+      "02": {
+        "progress": {
+          "pushups": 0,
+          "pullups": 0,
+          "squats": 0,
+          "abs": 0
+        },
+        "exercises": [
+          {
+            "id": "pushups",
+            "label": "Отжимания",
+            "goal": 30
+          },
+          {
+            "id": "pullups",
+            "label": "Подтягивания",
+            "goal": 10
+          },
+          {
+            "id": "squats",
+            "label": "Приседания",
+            "goal": 30
+          },
+          {
+            "id": "abs",
+            "label": "Пресс",
+            "goal": 30
+          }
+        ],
+        "completed": false
+      }
     }
   },
-  "exportedAt": "2026-06-20T16:59:04.938Z"
+  "exportedAt": "2026-12-02T18:23:41.861Z"
 }
